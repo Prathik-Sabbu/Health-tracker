@@ -8,6 +8,8 @@
         "frontend"
     ],
     "scripts": {
+        "dev": "npm --workspace=@health-tracker/frontend run dev",
+        "dev:backend": "npm --workspace=@health-tracker/backend run dev",
         "build": "npm run build --workspaces --if-present",
         "test": "npm run test --workspaces --if-present",
         "db:view": "node --import tsx scripts/view-db.ts"

@@ -2,7 +2,24 @@
     "name": "@health-tracker/frontend",
     "version": "1.0.0",
     "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite --host 0.0.0.0",
+        "build": "tsc && vite build",
+        "preview": "vite preview"
+    },
     "dependencies": {
-        "@health-tracker/shared": "*"
+        "@health-tracker/shared": "*",
+        "lucide-react": "^1.16.0",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1"
+    },
+    "devDependencies": {
+        "@types/react": "^18.3.3",
+        "@types/react-dom": "^18.3.0",
+        "@vitejs/plugin-react": "~4.3.4",
+        "typescript": "^5.5.3",
+        "vite": "^6.0.0",
+        "vite-plugin-pwa": "^1.1.0"
     }
 }
